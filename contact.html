@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Get in touch with Patter about a project, opportunity, or just to say hello.">
+  <title>Contact | Patter — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Patter, home"><span class="brand-mark">P</span><span>Patter<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a class="nav-contact" href="contact.html" aria-current="page">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" class="page-width inner-page contact-page">
+    <div class="page-heading">
+      <p class="eyebrow"><span class="status-dot"></span> THE NEXT GOOD THING</p>
+      <h1>Let’s make<br><span>something matter.</span></h1>
+      <p class="heading-intro">Have a project, an opportunity, or a particularly good book recommendation? My inbox is open.</p>
+    </div>
+    <section class="contact-layout">
+      <aside class="contact-aside">
+        <p class="eyebrow">FIND ME HERE</p>
+        <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+        <p class="contact-note">Replace this example address with your preferred contact email.</p>
+        <div class="contact-location"><span class="location-dot"></span> YOUR CITY · AVAILABLE WORLDWIDE</div>
+        <div class="contact-sticker" aria-hidden="true"><span>GOOD THINGS<br>HAPPEN WHEN<br>WE CONNECT.</span><i>✳</i></div>
+      </aside>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Your name <span aria-hidden="true">*</span><input id="name" name="name" type="text" autocomplete="name" placeholder="How should I call you?" required></label>
+          <label for="email">Email address <span aria-hidden="true">*</span><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        </div>
+        <label for="subject">What’s this about?<input id="subject" name="subject" type="text" placeholder="A project, an idea, a hello…"></label>
+        <label for="message">Your message <span aria-hidden="true">*</span><textarea id="message" name="message" rows="5" placeholder="Tell me a little about it…" required></textarea></label>
+        <button class="button button-dark form-submit" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="form-disclaimer">Demo form only — your message stays on this device. Connect a form service to receive submissions.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer page-width"><span>© <span data-year></span> Patter</span><span>MADE WITH CARE <span class="footer-star" aria-hidden="true">✳</span></span><a href="index.html">Back to home <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
